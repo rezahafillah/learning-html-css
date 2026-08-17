@@ -14,6 +14,10 @@ main {
     margin: 0 auto;
 }
 
+.aboutme {
+    text-align: justify;
+}
+
 footer {
     background-color: rgb(55, 74, 114);
     padding: 10px;
